@@ -7,15 +7,15 @@ type student struct {
 	age  int
 }
 
-func display(s student) {
-	fmt.Println("Name = ", s.name)
-	fmt.Println("Age = ", s.age)
-}
 func main() {
 	s := student{
 		name: "Pranay",
-		age:  18,
+		age:  19,
 	}
-	fmt.Println(s)
+
+	p := &s
+
+	fmt.Println("Name of student : ", p.name)
+	fmt.Println("Age of student : ", p.age)
 
 }

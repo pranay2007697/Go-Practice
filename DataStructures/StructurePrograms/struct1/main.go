@@ -4,18 +4,18 @@ import "fmt"
 
 type student struct {
 	name  string
-	age   int
 	marks float64
+	age   int
 }
 
 func main() {
-	var s student
-	s.name = "Pranay"
-	s.age = 19
-	s.marks = 88.80
-	fmt.Println("STUDENT DATA")
-	fmt.Println("Name = ", s.name)
-	fmt.Println("Age = ", s.age)
-	fmt.Println("Marks = ", s.marks)
+	s := student{
+		name:  "Pranay",
+		marks: 88.80,
+		age:   18,
+	}
 
+	fmt.Println("Name of student : ", s.name)
+	fmt.Println("Marks obtained by student : ", s.marks)
+	fmt.Println("Age of student : ", s.age)
 }
